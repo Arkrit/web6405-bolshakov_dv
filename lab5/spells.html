@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CastHub - заклинания</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CastHub</h1>
+        <p>Каталог заклинаний</p>
+    </header>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="spells.html">Заклинания</a>
+        <a href="schools.html">Школы магии</a>
+        <a href="form.html">Регистрация</a>
+    </nav>
+    <main>
+        <h2>Каталог заклинаний</h2>
+        <p>Нажмите на название заклинания, чтобы перейти к его описанию.</p>
+        <button class="button" id="refresh-spells" type="button">Обновить таблицу</button>
+        <p id="spells-status" role="status">Загрузка...</p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr><th>Название</th><th>Уровень</th><th>Использование</th><th>Школа магии</th><th>Дистанция</th></tr>
+                </thead>
+                <tbody id="spells-body"></tbody>
+            </table>
+        </div>
+        <section class="spell" id="fire">
+            <h3>Огненный снаряд</h3>
+            <p><strong>Школа:</strong> воплощение. <strong>Уровень:</strong> заговор. <strong>Использование:</strong> действие.</p>
+            <p>Маг выпускает небольшой снаряд огня в выбранную цель.</p>
+        </section>
+        <section class="spell" id="hand">
+            <h3>Волшебная рука</h3>
+            <p><strong>Школа:</strong> вызов. <strong>Уровень:</strong> заговор. <strong>Использование:</strong> действие.</p>
+            <p>Создаёт магическую руку, которая может взаимодействовать с небольшими предметами.</p>
+        </section>
+        <section class="spell" id="missile">
+            <h3>Волшебная стрела</h3>
+            <p><strong>Школа:</strong> воплощение. <strong>Уровень:</strong> 1 уровень. <strong>Использование:</strong> действие.</p>
+            <p>Магические снаряды поражают выбранные цели.</p>
+        </section>
+        <section class="spell" id="invisibility">
+            <h3>Невидимость</h3>
+            <p><strong>Школа:</strong> иллюзия. <strong>Уровень:</strong> 2 уровень. <strong>Использование:</strong> действие.</p>
+            <p>Заклинание делает выбранное существо невидимым на некоторое время.</p>
+        </section>
+    </main>
+    <footer>
+        <p>CastHub - лабораторная работа № 5</p>
+    </footer>
+    <script src="spells.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "/spells": {
+    "get": {
+      "data": [
+        {"id":"fire","name":"Огненный снаряд","level":"Заговор","casting":"Действие","school":"Воплощение","distance":"120 футов"},
+        {"id":"hand","name":"Волшебная рука","level":"Заговор","casting":"Действие","school":"Вызов","distance":"30 футов"},
+        {"id":"missile","name":"Волшебная стрела","level":"1 уровень","casting":"Действие","school":"Воплощение","distance":"120 футов"},
+        {"id":"invisibility","name":"Невидимость","level":"2 уровень","casting":"Действие","school":"Иллюзия","distance":"Касание"}
+      ]
+    }
+  },
+  "/applications": {
+    "post": {"success": true, "message": "Заявка принята"}
+  }
+}
