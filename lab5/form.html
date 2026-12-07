@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CastHub - регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CastHub</h1>
+        <p>Заявка в академию магии</p>
+    </header>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="spells.html">Заклинания</a>
+        <a href="schools.html">Школы магии</a>
+        <a href="form.html">Регистрация</a>
+    </nav>
+    <main>
+        <div class="form-card">
+            <h2>Регистрация в академии магии</h2>
+            <p>Заполните форму, чтобы подать заявку в академию магии.</p>
+            <form id="application-form" method="post" action="http://localhost:8000/applications" novalidate>
+                <div class="form-field">
+                    <label for="name">Имя мага</label>
+                    <input type="text" id="name" name="name" placeholder="Например, Мерлин" required minlength="2" aria-describedby="name-hint">
+                    <small class="field-hint" id="name-hint" aria-live="polite"></small>
+                </div>
+                <div class="form-field">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email" placeholder="mage@casthub.ru" required aria-describedby="email-hint">
+                    <small class="field-hint" id="email-hint" aria-live="polite"></small>
+                </div>
+                <div class="form-field">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" placeholder="Не менее 6 символов" required minlength="6" aria-describedby="password-hint">
+                    <small class="field-hint" id="password-hint" aria-live="polite"></small>
+                </div>
+                <div class="form-field form-field--checkbox">
+                    <label>
+                        <input type="checkbox" id="agreement" name="agreement" required aria-describedby="agreement-hint">
+                        Я согласен(на) на обработку персональных данных
+                    </label>
+                    <small class="field-hint" id="agreement-hint" aria-live="polite"></small>
+                </div>
+                <button class="button" type="submit">Отправить заявку</button>
+                <div class="form-status" id="form-status" role="status"></div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>CastHub - лабораторная работа № 5</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
